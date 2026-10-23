@@ -1,0 +1,39 @@
+{
+  "name": "crud-quest",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @crud-quest/library build && pnpm --filter @crud-quest/executor build && pnpm --filter @crud-quest/content build && pnpm --filter @crud-quest/grader build && pnpm -r --parallel --filter @crud-quest/web --filter @crud-quest/server dev",
+    "build": "pnpm --recursive --if-present build",
+    "lint": "eslint .",
+    "test": "vitest run --passWithNoTests",
+    "typecheck": "tsc -p apps/web/tsconfig.json --noEmit && tsc -p packages/library/tsconfig.json --noEmit && tsc -p packages/executor/tsconfig.json --noEmit && tsc -p packages/content/tsconfig.json --noEmit && tsc -p packages/grader/tsconfig.json --noEmit && tsc -p apps/server/tsconfig.json --noEmit",
+    "library:up": "docker compose up -d --wait library",
+    "library:down": "docker compose stop library",
+    "library:generate": "pnpm --filter @crud-quest/library generate",
+    "library:ingest": "pnpm --filter @crud-quest/library ingest",
+    "library:verify": "pnpm --filter @crud-quest/library verify",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "@types/node": "^22.10.5",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "eslint": "^9.17.0",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "eslint-plugin-react-refresh": "^0.4.16",
+    "globals": "^15.14.0",
+    "prettier": "^3.4.2",
+    "typescript": "^5.7.3",
+    "typescript-eslint": "^8.19.1",
+    "vite": "^6.0.7",
+    "vitest": "^2.1.8"
+  }
+}

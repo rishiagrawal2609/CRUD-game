@@ -1,0 +1,3 @@
+[
+{"_id":"dataset","datasetVersion":"2026.1","generatedFor":{"$date":{"$numberLong":"1782777600000"}},"seed":{"$numberInt":"20261"},"counts":{"books":{"$numberInt":"1200"},"members":{"$numberInt":"1000"},"loans":{"$numberInt":"1500"},"holds":{"$numberInt":"1000"},"branches":{"$numberInt":"1000"},"counters":{"$numberInt":"1001"},"starter_books":{"$numberInt":"1000"},"workshop_books":{"$numberInt":"1000"},"dirty_books":{"$numberInt":"1000"},"catalog_large":{"$numberInt":"5000"}}}
+]

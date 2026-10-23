@@ -1,0 +1,78 @@
+{
+  "nav": {
+    "brand": "CRUD Quest",
+    "home": "CRUD Quest home",
+    "mainNavigation": "Main navigation",
+    "levels": "The levels",
+    "howItWorks": "How it works",
+    "playground": "Playground",
+    "noAccount": "No account needed"
+  },
+  "hero": {
+    "eyebrow": "MongoDB, learned hands-on",
+    "titleFirst": "Make the data",
+    "titleSecond": "answer back.",
+    "descriptionBefore": "Learn MongoDB by writing real",
+    "descriptionAfter": "queries. Explore a city library, try changes in your own copy, and build confidence one small win at a time.",
+    "start": "Open the playground",
+    "allLevels": "See all 7 levels",
+    "progress": "Your progress stays in this browser.",
+    "room": "the reading room",
+    "readOnly": "read-only",
+    "queryComment": "// Find a book by its author",
+    "author": "Octavia E. Butler",
+    "title": "Kindred",
+    "bookMeta": "Octavia E. Butler",
+    "year": "1979",
+    "resultCount": "1 document found",
+    "firstQuery": "your first query",
+    "stampTop": "LEARN BY",
+    "stampCenter": "doing",
+    "stampBottom": "EST. ONE QUERY AT A TIME",
+    "queryPreviewLabel": "Example MongoDB query and result"
+  },
+  "start": {
+    "eyebrow": "Choose your starting point",
+    "titleFirst": "Same destination.",
+    "titleSecond": "A path that fits you.",
+    "aside": "The full path is here to explore. Lessons will come online as they’re built.",
+    "beginnerTitle": "I’m new to databases",
+    "beginnerDescription": "Start gently. Learn what a document is, then make your first query.",
+    "sqlTitle": "I know SQL already",
+    "sqlDescription": "Map familiar ideas like SELECT and UPDATE to MongoDB’s document model.",
+    "workshopTitle": "Short on time?",
+    "workshopDescription": "Practice find, insert, update, and delete in 20 minutes."
+  },
+  "levels": {
+    "eyebrow": "The collection",
+    "titleFirst": "Seven levels.",
+    "titleSecond": "One growing skill.",
+    "description": "Start anywhere. Every challenge gives you a real task, a query prompt, and room to explore before you submit.",
+    "state": "Planned",
+    "listLabel": "MongoDB learning levels",
+    "bossNote": "Every level ends with a boss challenge that brings the ideas together.",
+    "items": [
+      { "name": "Find your footing", "topic": "Documents, collections, find" },
+      { "name": "Ask better questions", "topic": "Comparison and logical filters" },
+      { "name": "Shape the results", "topic": "Projection, sort, limit" },
+      { "name": "Make a careful change", "topic": "Update operators" },
+      { "name": "Work with a shelf", "topic": "Arrays and embedded documents" },
+      { "name": "Build a pipeline", "topic": "Advanced updates and transactions" },
+      { "name": "Put it together", "topic": "Indexes, explain, and capstone" }
+    ]
+  },
+  "safety": {
+    "eyebrow": "Room to experiment",
+    "titleFirst": "Practice freely.",
+    "titleSecond": "The shared library stays safe.",
+    "description": "Look through the shared catalog whenever you like. When a lesson asks you to write, you work in a fresh personal copy that can be reset at any time.",
+    "shared": "Shared library",
+    "readOnly": "read-only",
+    "copy": "Your copy",
+    "resettable": "resettable"
+  },
+  "footer": {
+    "tagline": "Made for curious minds and careful queries.",
+    "backToTop": "Back to top"
+  }
+}

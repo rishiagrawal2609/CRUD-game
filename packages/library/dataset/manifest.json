@@ -1,0 +1,61 @@
+{
+  "datasetVersion": "2026.1",
+  "seed": 20261,
+  "collections": {
+    "books": {
+      "file": "books.json",
+      "count": 1200,
+      "sha256": "a1932276ea35caced6874cad2e75db8d7669ff7e4401433c72d4c6c5469cf9a3"
+    },
+    "members": {
+      "file": "members.json",
+      "count": 1000,
+      "sha256": "94b3a25182e3a3f25265366848007e6fc45763599292f869b4c24e5b28f1cd67"
+    },
+    "loans": {
+      "file": "loans.json",
+      "count": 1500,
+      "sha256": "6f16806e1113b373c2c13a7623dbf20b0a626ca4cf4a25200066d4702515c8e5"
+    },
+    "holds": {
+      "file": "holds.json",
+      "count": 1000,
+      "sha256": "8b5000da68a641e90a08d221188fab92607f953c4cd44d957705a52a6ba7c62f"
+    },
+    "branches": {
+      "file": "branches.json",
+      "count": 1000,
+      "sha256": "3f339807e8984f25a717e0edc333bf691388b7779678c495d67e80b2a9c875a3"
+    },
+    "counters": {
+      "file": "counters.json",
+      "count": 1001,
+      "sha256": "d644367eea4bcadea04558028215efae93c806b6867b61c847c5b7b186685d37"
+    },
+    "starter_books": {
+      "file": "starter_books.json",
+      "count": 1000,
+      "sha256": "dde69fd82016453587f3d09a8b95b3deeaf81c5bb4200c4e272089baee4d2f1b"
+    },
+    "workshop_books": {
+      "file": "workshop_books.json",
+      "count": 1000,
+      "sha256": "4a75abbe2f4bdd87b4e2aeaa6b01d16179038372cde50391c3103df40e2dcd32"
+    },
+    "dirty_books": {
+      "file": "dirty_books.json",
+      "count": 1000,
+      "sha256": "5e499a8149ffb0c58cd5fc2ed2e78912f3ab73f16beab65c7ad4e376f61d3c68"
+    },
+    "catalog_large": {
+      "file": "catalog_large.json",
+      "count": 5000,
+      "sha256": "5a627ed0f0532f9969629109dc4ee42a62d24c3176c152fb9cb03ea98c1011c1"
+    },
+    "meta": {
+      "file": "meta.json",
+      "count": 1,
+      "sha256": "4c06fbfa043d92ec63b2251b3110b3637aacee8eeb2b04b2808a3807d1c08fd2"
+    }
+  }
+}

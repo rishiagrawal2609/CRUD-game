@@ -1,0 +1,19 @@
+# Local services. The scratch engine and the app join this file in later build phases (BUILD_PLAN.md §17).
+services:
+  library: # the shared Library DB; the app only ever connects as the read-only library_reader user
+    image: mongo:8.2 # 8.0 cannot start on Linux kernels ≥ 6.19 (SERVER-121912), which recent Docker VMs use
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: ${LIBRARY_ADMIN_PASSWORD:?set LIBRARY_ADMIN_PASSWORD in .env}
+    ports:
+      - '127.0.0.1:27018:27017' # local tooling only (ingest, verify, Compass); never published when hosted
+    volumes:
+      - library-data:/data/db
+    healthcheck:
+      test: ['CMD', 'mongosh', '--quiet', '--eval', "db.adminCommand('ping').ok"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  library-data:
